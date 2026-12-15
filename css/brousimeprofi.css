@@ -38,3 +38,7 @@ body.type-category #filters .bp-filter-toggle:focus-visible {
     outline: 2px solid currentColor;
     outline-offset: 2px;
 }
+
+body.type-category #filters h4:has(> .bp-filter-toggle[aria-expanded="false"]) {
+    margin-bottom: 0;
+}
