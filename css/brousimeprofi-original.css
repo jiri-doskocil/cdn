@@ -1,0 +1,262 @@
+<style>
+.top-nav-button-login {
+	color: #fff;
+}
+
+.top-navigation-bar, .top-navigation-menu, .top-navigation-contacts {
+    border-top-color: #b90909;
+    border-bottom-color: #b90909;
+    background-color: #b90909;
+}
+.top-navigation-bar a, .top-navigation-bar .dropdown button {
+    color: #fff;    font-weight: normal;
+}
+.top-navigation-contacts a {margin-right: 15px;}
+.homepage-box {
+    border-top-color: transparent;
+    border-bottom-color: transparent;
+    background-color: transparent;
+}
+.lSAction > a {
+    opacity: 1;
+    border-radius: 100%;
+    color: #fff !important;
+}
+
+.lSAction > a:before {
+    background: #b90909;
+    border-radius: 100%;
+}
+.lSAction > a:hover::before {background-color:black;}
+.lSSlideOuter.dklabSliderplusHome .lSAction > .lSNext {
+    right: -35px;
+}
+.lSSlideOuter.dklabSliderplusHome .lSAction > .lSPrev {
+    left: -35px;
+}
+.benefitBanner__item {overflow: visible;}
+.benefitBanner__picture {
+    box-shadow: 0 0 30px #00000020;
+    width: 75px;
+    height: 75px;
+    border-radius: 100%;
+    background: #fff;
+}
+.benefitBanner__img {
+    width: 46px;
+    height: auto;
+    margin: auto;
+}
+.in-index .benefitBanner {
+    margin-bottom: 0;
+}
+.variant_wrapper {
+    padding: 10px;
+    background: #f6f6f6;
+    margin-bottom: 20px;
+    border-left: solid 2px #b90909;
+    padding-left: 20px;
+}
+@media (min-width: 480px) and (max-width: 1199px) {
+.multiple-columns-body .position--benefitProduct .benefitBanner__item {flex: 1 1 50%;}
+}
+@media (min-width: 1200px) {
+.multiple-columns-body .position--benefitProduct .benefitBanner__item {flex: 1 1 50%;}
+}
+.p-info-wrapper .detail-parameters {
+    margin-bottom: 0;
+}
+
+.btn.btn-primary, a.btn.btn-primary {
+    color: #fff;
+    border-color: #10b311;
+    background-color: #10b311;
+}
+.btn.btn-primary:hover, a.btn.btn-primary:hover {border-color: #008101;
+    color: #fff;
+    background-color: #008101;}
+.navigation-buttons > a[data-target="cart"] i {
+    background-color: #10b311;
+}
+.advanced-order {
+    border-top: solid 3px #10b311;
+}
+.benefitBanner__picture:hover {
+    box-shadow: 0 0 30px #cb000063;
+}
+.type-product .benefitBanner__title, .type-product .benefitBanner__data {
+    font-size: 12px;
+}
+.link-icon.print {display: none;}
+.products-block.products .p .name {font-weight:600;}
+
+/* variants edit */
+#variants .table-row:nth-child(even) {background:#f6f6f6;}
+#variants .table-row:nth-child(even) .quantity input {background:#fff;}
+
+@media (min-width:768px) {
+.kn_var > div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.kn_var .variant-name {
+    margin-bottom: 0;
+    display: flex;
+    gap: 10px;
+}
+.kn_var .var_param {
+    display: flex;
+    flex-direction: column;
+    padding-right: 20px;
+        text-align: center;
+}
+}
+@media (min-width:1440px) {
+#variants .table-row:not(:first-child) .var_param strong {
+    visibility: hidden;
+    height: 0;
+}
+#variants .table-row:first-child .var_param strong {display:block;margin-bottom:10px;}
+#variants .table-row:first-child .var_param {margin-bottom: 8px;}
+.kn_var .variant-name + span:before {content:'|';color: #000;}
+}
+/* 3.1: cena, množství a tlačítko v jednom řádku */
+#variants .table-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 8px;
+    align-items: center;
+    padding: 12px 10px;
+}
+#variants .table-row > .table-col {width: auto; min-width: 0; padding: 0;}
+#variants .table-row > .variant-name-wrapper {grid-column: 1 / -1; margin: 0;}
+#variants .variant-price-wrap {text-align: left;}
+#variants .variant-cart fieldset {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    min-width: 0;
+}
+#variants .variant-cart .quantity {flex: 0 0 70px; width: 70px; margin: 0;}
+#variants .quantity input {width: 100%; text-align: center;}
+#variants .variant-cart .btn-cart {flex: 0 0 auto; margin: 0;}
+@media (max-width:1439px) {
+    .kn_var > div {flex-wrap: wrap;}
+    .kn_var .variant-name {width: 100%;}
+}
+@media (min-width:1200px) {
+    #variants .table-row {grid-template-columns: minmax(0, 1fr) minmax(130px, auto) auto; gap: 16px;}
+    #variants .table-row > .variant-name-wrapper {grid-column: auto;}
+}
+
+@media (max-width:767px) {
+.variant-name {
+    font-weight: 800;
+}
+}
+.variant-cart .btn.btn-plain, .variant-cart a.btn.btn-plain {
+    background-color: var(--color-secondary);
+    border-color: var(--color-secondary);
+    color: #fff;
+    padding: 10px;
+    text-align: center;
+}
+.variant-cart .btn.btn-plain:hover, .variant-cart a.btn.btn-plain:hover {
+    border-color: #008101;
+    color: #fff;
+    background-color: #008101;
+}
+.variant-cart .btn.add-to-cart-button:before,
+.variant-cart .btn.btn-cart:before,
+.variant-cart a.btn.add-to-cart-button:before,
+.variant-cart a.btn.btn-cart:before {
+    margin-right: 3px;
+}
+.tab-content>.active {
+    order: -9;
+}
+.tab-content>.tab-pane {
+    display: block;
+    opacity: 1;
+}
+.type-product .tab-content {display:flex;flex-direction:column;}
+.type-product .tab-content>.tab-pane {
+    padding: 20px;
+}
+.basic-description > h3:first-child {
+    display: block;
+}
+.responsive-nav .shp-tabs-holder {
+    margin-bottom: 0;
+    width: calc(100% + 40px);
+    margin-left: -20px;
+    padding: 20px 20px 0 20px;
+}
+.responsive-nav .visible-links {
+    display: flex;
+    gap: 5px;
+}
+.shp-tabs-holder ul.shp-tabs li a {
+    border-radius: 15px 15px 0 0;
+    background: #545454;
+    color: #fff;
+    border: none;
+}
+.shp-tabs-holder ul.shp-tabs li.active a {
+    color: #b90909;
+    background: #fff;
+    box-shadow: 0 0 20px #b909098c;
+}
+.shp-tabs-holder ul.shp-tabs li a:hover,
+.shp-tabs-holder ul.shp-tabs li.active a:hover {
+color: #fff;background:var(--color-tertiary);
+}
+.responsive-nav + .col-sm-12 {
+    z-index: 6;
+    background: #fff;
+    position: relative;
+    padding-top: 19px;
+}
+.responsive-nav {
+    margin-bottom: 0;
+}
+.has_variants .p-detail-inner-header .p-code {
+    display: none;
+}
+@media (max-width: 767px) {
+    .navigation-buttons a[data-target=cart], .navigation-buttons a[data-target=cart]:hover,
+    .responsive-tools [data-target=search], .responsive-tools [data-target=search]:hover,
+    .dkLabFavHeaderIconBtn {
+        color: #fff;
+    }
+.responsive-tools>a[data-target=navigation]:before, .responsive-tools>a[data-target=navigation]:hover:before {
+        background-color: transparent;
+    }
+}
+
+.contact-box ul li>span:before {
+    top: 9px;
+}
+#footer .contact-box ul li>span.tel:after {
+    content: '(Volejte 10:00 – 16:00)';
+    display: block;
+    color: #aeaeae;
+}
+
+/* Skrytí dostupnosti produktů */
+body.type-category .product:has(.widget-parameter-wrapper) .availability {
+    display: none;
+}
+
+:root {
+--header-info-bar-BG: #e2cc10;
+--header-info-bar-BG-hover: #e2cc10;
+--header-info-bar-text-color: #000;
+--header-info-bar-icon-color: #000;
+}
+</style>
